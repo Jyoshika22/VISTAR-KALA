@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+**/data/
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep
+
+# Logs and temporary files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+
+# Local editor and OS files
+.vscode/
+.idea/
+vistar-kala-backend/src/scripts/repairBuyerDemo_files/ git add.gitignore
+vistar-kala-backend/src/scripts/repairBuyerDemo_files/
