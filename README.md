@@ -4,7 +4,16 @@ Bridging Heritage Craftsmanship with Digital Commerce
 
 VISTAR KALA is a student hackathon project focused on empowering traditional artisans through digital commerce and AI-assisted tools. It aims to help artisans showcase handcrafted products, connect with buyers and businesses, and explore smarter product catalog creation.
 
-Project Objectives
+## Screenshots
+
+### Home Page
+<img width="1900" height="1023" alt="Screenshot 2026-12-31 073041" src="https://github.com/user-attachments/assets/6c689a5c-f7eb-4480-95fc-b4f2c81fb5c6" />
+
+
+### Login Page ( Available in Telugu)
+<img width="1901" height="1040" alt="Screenshot 2026-12-31 073434" src="https://github.com/user-attachments/assets/b0bbba74-959c-4204-be7f-5224cf80b05d" />
+
+
 ## My Contribution
 
 I worked as a frontend developer in a team of 4. I built frontend
@@ -15,6 +24,7 @@ interfaces for buyer and artisan workflows using HTML and JavaScript.
 Qualified for Round 2 of the college-level hackathon for
 Smart India Hackathon (SIH) 2026.
 
+Project Objectives
 - Help traditional artisans reach digital customers.
 - Simplify product showcasing and catalog creation.
 - Connect artisans, individual buyers, and business buyers.
